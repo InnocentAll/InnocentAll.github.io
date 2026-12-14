@@ -5,9 +5,15 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Innocent ALLAMADJI - Portfolio Data Scientist</title>
-  <meta content="Portfolio de Djimrassem Innocent ALLAMADJI, Étudiant en Data Science et Big Data à Marseille." name="description">
-  
+  <title>Innocent ALLAMADJI - Portfolio Data & Statistiques</title>
+  <meta content="Portfolio de Djimrassem Innocent ALLAMADJI, Étudiant en Master 1 MASS POP à Aix-Marseille Université (Marseille)." name="description">
+  <meta content="Data Analyst, Data Scientist, Statistiques, Analyse de données, Marseille, Python, R, SQL" name="keywords">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
@@ -16,17 +22,49 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <link href="assets/css/style.css" rel="stylesheet">
-  
+
   <style>
-    /* Correction visuelle du nom dans la barre latérale */
     #header .profile h1 a {
-      color: #ffffff !important; /* Blanc pur pour une visibilité maximale */
+      color: #fff;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1px;
+      text-shadow: 0px 2px 4px rgba(0,0,0,0.3);
     }
-    .resume-item ul { padding-left: 20px; }
-    .resume-item ul li { margin-bottom: 5px; }
+
+    #hero h1 {
+      color: #fff;
+      font-weight: 800;
+      text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+    }
+
+    #hero p {
+      color: #fff;
+      font-weight: 600;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+    }
+
+    #hero p span {
+      color: #00d4ff;
+      border-bottom: 2px solid #00d4ff;
+    }
+
+    .about .content ul li {
+      word-break: break-word;
+    }
+
+    .skills .skills-content {
+      overflow: hidden;
+    }
+
+    .skills .progress {
+      padding-right: 4px;
+      box-sizing: border-box;
+    }
+
+    .skills .progress .skill .val {
+      float: right;
+      font-style: normal;
+      margin-left: 8px;
+    }
   </style>
 </head>
 
@@ -36,9 +74,10 @@
 
   <header id="header">
     <div class="d-flex flex-column">
+
       <div class="profile">
         <img src="assets/img/profile-img.jpg" alt="Innocent ALLAMADJI" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Innocent ALLAMADJI</a></h1>
+        <h1 class="text-light"><a href="index.html" class="text-white fw-bold" style="text-decoration: none;">Innocent ALLAMADJI</a></h1>
         <div class="social-links mt-3 text-center">
           <a href="https://github.com/InnocentAll" class="github" target="_blank"><i class="bx bxl-github"></i></a>
           <a href="https://www.linkedin.com/in/djimrassem-innocent-allamadji-b94789263/" class="linkedin" target="_blank"><i class="bx bxl-linkedin"></i></a>
@@ -62,7 +101,7 @@
   <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
     <div class="hero-container" data-aos="fade-in">
       <h1>Innocent ALLAMADJI</h1>
-      <p>Je suis <span class="typed" data-typed-items="Data Scientist, Expert Machine Learning, Data Analyst, Ingénieur Informatique"></span></p>
+      <p>Je suis <span class="typed" data-typed-items="Data Analyst, Data Scientist junior, Analyse de données & statistiques"></span></p>
     </div>
   </section>
 
@@ -72,25 +111,25 @@
       <div class="container">
         <div class="section-title">
           <h2>À propos</h2>
-          <p>Étudiant en <strong>Licence Pro. "Informatique Décisionnelle, Statistiques et Big Data"</strong> à Marseille. Passionné par l'IA et la Business Intelligence, je recherche un <strong>stage (Mars - Août 2026)</strong> pour appliquer mes compétences en analyse et modélisation.</p>
+          <p>Étudiant en <strong>Master 1 MASS POP (Analyse des Populations)</strong> à Aix-Marseille Université (site Saint-Charles) depuis septembre 2026, titulaire d'une <strong>Licence Professionnelle Informatique Décisionnelle, Statistiques et Big Data</strong> (AMU, 2026). Intéressé par l'analyse de données, les statistiques appliquées et l'aide à la décision.</p>
         </div>
         <div class="row">
           <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
+            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="Innocent ALLAMADJI">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Expertise Data & IA</h3>
+            <h3>Data, Statistiques & Développement</h3>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Ville:</strong> <span>Marseille, France</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>allamadjidjimrasseminnocent@gmail.com</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Ville :</strong> <span>Marseille, France</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email :</strong> <span>djimrassem.ALLAMADJI@etu.univ-amu.fr</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Téléphone:</strong> <span>+33 7 53 82 28 38</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>GitHub:</strong> <span>@InnocentAll</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Téléphone :</strong> <span>+33 7 59 42 28 38</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>GitHub :</strong> <span>InnocentAll</span></li>
                 </ul>
               </div>
             </div>
@@ -102,87 +141,86 @@
     <section id="resume" class="resume">
       <div class="container">
         <div class="section-title">
-          <h2>Parcours & Expériences</h2>
+          <h2>Parcours Professionnel & Formation</h2>
         </div>
         <div class="row">
           <div class="col-lg-6" data-aos="fade-up">
             <h3 class="resume-title">Formation</h3>
+
             <div class="resume-item">
-              <h4>Licence Professionnelle (AMU)</h4>
-              <h5>2025 - Présent</h5>
-              <p><em>Université d'Aix-Marseille, France</em></p>
-              <p>Métiers du décisionnel, statistique et Big Data.</p>
+              <h4>Master 1 MASS POP - Analyse des Populations</h4>
+              <h5>Depuis Septembre 2026</h5>
+              <p><em>Aix-Marseille Université - Site Saint-Charles</em></p>
+              <p>Mathématiques appliquées et sciences sociales, analyse statistique et étude des populations.</p>
             </div>
+
             <div class="resume-item">
-              <h4>Licence Data Developer</h4>
-              <h5>2023</h5>
-              <p><em>Projet Tech4Tchad | Simplon | Univ. N'Djamena</em></p>
-              <p>Concepts SQL/NoSQL, Python, R, et structures de données.</p>
+              <h4>Licence Pro. Sciences et Technologies</h4>
+              <h5>2025 - 2026</h5>
+              <p><em>Aix-Marseille Université - UFR Sciences</em></p>
+              <p>Parcours Informatique Décisionnelle, Statistiques et Big Data (validée en 2026).</p>
             </div>
+
+            <div class="resume-item">
+              <h4>Licence Professionnelle & Certification Data Developer</h4>
+              <h5>2022 - 2023</h5>
+              <p><em>Université de N'Djamena | Simplon.co (Projet Tech4Tchad)</em></p>
+              <ul>
+                <li><strong>Data Science :</strong> Analyse de données de bout en bout avec Python, Machine Learning et initiation au Deep Learning.</li>
+                <li><strong>BI & Big Data :</strong> Architecture de Data Warehouse et visualisation de données avec Power BI et bibliothèques Python.</li>
+                <li><strong>Développement Fullstack & Mobile :</strong> Conception d'applications Web (Django, Laravel) et Mobiles (Flutter/Dart).</li>
+                <li><strong>Outils & Gestion :</strong> Pratique de Git/GitHub, Excel avancé et Anglais technique.</li>
+              </ul>
+            </div>
+
             <div class="resume-item">
               <h4>Ingénieur des Travaux en Informatique</h4>
               <h5>2021</h5>
-              <p><em>Université de N'Djamena, Tchad</em></p>
-              <p>Faculté des Sciences Exactes et Appliquées.</p>
-            </div>
-            <div class="resume-item">
-              <h4>Baccalauréat D</h4>
-              <h5>2018</h5>
-              <p><em>Lycée Franco-anglais d'Abena, N'Djamena</em></p>
+              <p><em>Faculté des Sciences Exactes et Appliquées | Université de N'Djamena</em></p>
             </div>
           </div>
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
             <h3 class="resume-title">Expériences Professionnelles</h3>
+
             <div class="resume-item">
-              <h4>Enquêteur (Post Campagne Polio)</h4>
-              <h5>Nov 2024 (27 au 30)</h5>
-              <p><em>OMS / District de Bokoro, Tchad</em></p>
+              <h4>Enquêteur sur le terrain</h4>
+              <h5>Octobre - Novembre 2024</h5>
+              <p><em>OMS Tchad & Programme Alimentaire Mondial (PAM)</em></p>
               <ul>
-                <li>Évaluation de la couverture vaccinale via l'outil <strong>ODK Collect</strong>.</li>
-                <li>Détection de cas de paralysie flasque aiguë (PFA) sur le terrain.</li>
+                <li><strong>Santé publique :</strong> Évaluation de la couverture vaccinale (polio) et détection de cas de paralysie flasque aiguë.</li>
+                <li><strong>Aide humanitaire :</strong> Ciblage des sinistrés d'inondations pour l'assistance alimentaire nutritionnelle.</li>
+                <li><strong>Collecte de données :</strong> Recueil de données géographiques, sanitaires et photos via <strong>ODK Collect</strong>.</li>
               </ul>
             </div>
-            <div class="resume-item">
-              <h4>Enquêteur de Terrain (Ciblage)</h4>
-              <h5>Oct 2024 (16 au 20)</h5>
-              <p><em>ADES / Programme Alimentaire Mondial (PAM)</em></p>
-              <ul>
-                <li>Collecte de données géographiques et sanitaires pour assistance nutritionnelle.</li>
-                <li>Renseignement des ménages via <strong>ODK Collect et SCOPE</strong>.</li>
-              </ul>
-            </div>
+
             <div class="resume-item">
               <h4>Développeur Web, Mobile et de Données</h4>
-              <h5>Fév - Juil 2024</h5>
-              <p><em>OMION IT Consulting, N'Djamena</em></p>
+              <h5>Février 2024 - Juillet 2025</h5>
+              <p><em>ORION IT Consulting, N'Djamena</em></p>
               <ul>
-                <li>Conception de bases de données SQL et analyse pour insights clients.</li>
-                <li>Développement d'applications sur mesure.</li>
+                <li><strong>Applications :</strong> Développement de solutions web et mobiles sur mesure pour des entreprises clientes.</li>
+                <li><strong>Base de données :</strong> Conception et implémentation d'architectures <strong>SQL sécurisées</strong>.</li>
+                <li><strong>Analyse de données :</strong> Traitement et visualisation des données pour appuyer le suivi des activités.</li>
               </ul>
             </div>
+
             <div class="resume-item">
               <h4>Stage en Intelligence Artificielle</h4>
-              <h5>Oct - Déc 2023</h5>
-              <p><em>Force N / Univ. Numérique Cheikh Hamidou Kane</em></p>
+              <h5>Octobre - Décembre 2023</h5>
+              <p><em>Force N / Université Numérique Cheikh Hamidou Kane (Sénégal)</em></p>
               <ul>
-                <li>Exploration d'outils d'IA et Traitement du Langage Naturel (NLP).</li>
+                <li><strong>IA & NLP :</strong> Exploration d'outils d'intelligence artificielle, traitement du langage naturel et vision par ordinateur.</li>
               </ul>
             </div>
+
             <div class="resume-item">
-              <h4>Data Developper (Projet Pratique)</h4>
-              <h5>2022 - 2023</h5>
-              <p><em>Tech4Tchad | Simplon</em></p>
-              <ul>
-                <li>Visualisation sur Tableau/Power BI et Machine Learning avec Python.</li>
-              </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Stage Concepteur Graphique</h4>
-              <h5>Fév - Juin 2021</h5>
+              <h4>Stage Concepteur Graphique & Web</h4>
+              <h5>Février - Juin 2021</h5>
               <p><em>Imprimerie Bingo, N'Djamena</em></p>
               <ul>
-                <li>Design de supports via Adobe Suite et création d'une application web vitrine.</li>
+                <li><strong>Design :</strong> Création de supports de communication (logos, affiches) via <strong>Adobe Creative Suite</strong> et Canva.</li>
+                <li><strong>Développement :</strong> Conception d'un site vitrine avec <strong>HTML, CSS, PHP, JavaScript et MySQL</strong>.</li>
               </ul>
             </div>
           </div>
@@ -198,30 +236,42 @@
         <div class="row skills-content">
           <div class="col-lg-6" data-aos="fade-up">
             <div class="progress">
-              <span class="skill">Python (Pandas, Scikit-Learn, ML) <i class="val">90%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div>
+              <span class="skill">Python (Analyse de données, ML) <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
             </div>
             <div class="progress">
-              <span class="skill">Bases de données (SQL, NoSQL, Firebase) <i class="val">85%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div>
+              <span class="skill">SQL & NoSQL (MySQL, PostgreSQL, Firebase) <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
             </div>
             <div class="progress">
-              <span class="skill">BI (Power BI, Tableau, Excel) <i class="val">75%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div></div>
+              <span class="skill">Power BI / Tableau / Excel <i class="val">75%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
             </div>
           </div>
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
             <div class="progress">
-              <span class="skill">Dev Frameworks (Django, Flutter, Laravel) <i class="val">80%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div>
+              <span class="skill">Frameworks (Django, Flutter, Laravel) <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
             </div>
             <div class="progress">
-              <span class="skill">Web (HTML/CSS, JS, Bootstrap) <i class="val">80%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div>
+              <span class="skill">Web (HTML, CSS, JavaScript) <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
             </div>
             <div class="progress">
-              <span class="skill">Design (Adobe Photoshop, Illustrator) <i class="val">70%</i></span>
-              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div></div>
+              <span class="skill">Design (Photoshop, Illustrator, Canva) <i class="val">70%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -232,28 +282,26 @@
       <div class="container">
         <div class="section-title">
           <h2>Projets Réalisés</h2>
+          <p>Retrouvez mes travaux les plus récents sur mon <a href="https://github.com/InnocentAll" target="_blank">GitHub</a>.</p>
         </div>
         <div class="row">
-          <div class="col-lg-6 mb-4">
+          <div class="col-lg-6 col-md-6 mb-4">
             <div class="card h-100 shadow-sm border-0">
               <div class="card-body">
                 <h5 class="card-title text-primary">IsolationForest-Health-CPAM</h5>
-                <p class="card-text">IA pour la détection d'anomalies dans les données de santé de l'Assurance Maladie.</p>
-                <div class="mt-2"><span class="badge bg-dark">Python</span> <span class="badge bg-dark">IA</span></div>
+                <p class="card-text">Détection d'anomalies dans les données de santé (Assurance Maladie) via l'algorithme Isolation Forest.</p>
+                <div class="mt-2"><span class="badge bg-secondary">Python</span> <span class="badge bg-secondary">Jupyter</span> <span class="badge bg-secondary">Data Science</span></div>
               </div>
             </div>
           </div>
-          <div class="col-lg-6 mb-4">
+          <div class="col-lg-6 col-md-6 mb-4">
             <div class="card h-100 shadow-sm border-0">
               <div class="card-body">
                 <h5 class="card-title text-primary">ImmoPredict2025</h5>
-                <p class="card-text">Estimation immobilière intelligente basée sur les données réelles DVF avec Streamlit.</p>
-                <div class="mt-2"><span class="badge bg-dark">Machine Learning</span> <span class="badge bg-dark">Streamlit</span></div>
+                <p class="card-text">Application d'estimation immobilière basée sur les données DVF 2025 avec interface Streamlit.</p>
+                <div class="mt-2"><span class="badge bg-secondary">Streamlit</span> <span class="badge bg-secondary">Machine Learning</span> <span class="badge bg-secondary">DVF</span></div>
               </div>
             </div>
-          </div>
-          <div class="col-lg-12">
-            <p class="text-center mt-3">Autres projets : <strong>Innopay</strong> (Django), <strong>Gestion Scolaire</strong> (PHP/SQL), <strong>Gestion Restaurant</strong> (Flutter).</p>
           </div>
         </div>
       </div>
@@ -261,12 +309,16 @@
 
     <section id="contact" class="contact">
       <div class="container">
-        <div class="section-title"><h2>Contact</h2></div>
+        <div class="section-title">
+          <h2>Contact</h2>
+        </div>
         <div class="row">
-          <div class="col-lg-12 info">
-            <div class="address"><i class="bi bi-geo-alt"></i><h4>Ville:</h4><p>Marseille, France</p></div>
-            <div class="email"><i class="bi bi-envelope"></i><h4>Email:</h4><p>allamadjidjimrasseminnocent@gmail.com</p></div>
-            <div class="phone"><i class="bi bi-phone"></i><h4>Tel:</h4><p>+33 7 53 82 28 38</p></div>
+          <div class="col-lg-12">
+            <div class="info">
+              <div class="address"><i class="bi bi-geo-alt"></i><h4>Localisation :</h4><p>Marseille, France</p></div>
+              <div class="email"><i class="bi bi-envelope"></i><h4>Email :</h4><p>djimrassem.ALLAMADJI@etu.univ-amu.fr</p></div>
+              <div class="phone"><i class="bi bi-phone"></i><h4>Téléphone :</h4><p>+33 7 59 42 28 38</p></div>
+            </div>
           </div>
         </div>
       </div>
@@ -281,6 +333,7 @@
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/typed.js/typed.min.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+
   <script src="assets/js/main.js"></script>
 
 </body>
